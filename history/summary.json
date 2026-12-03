@@ -25,11 +25,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/plex.hlnet.us.ico",
     "slug": "plex-hlnet-us",
     "status": "down",
-    "uptime": "99.38%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.38%",
+    "uptime": "99.31%",
+    "uptimeDay": "93.70%",
+    "uptimeWeek": "99.10%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.31%",
     "time": 234,
     "timeDay": 0,
     "timeWeek": 522,
@@ -40,7 +40,7 @@
       "2026-09-16": 71,
       "2026-10-29": 258,
       "2026-10-28": 425,
-      "2026-12-03": 1
+      "2026-12-03": 91
     }
   },
   {
@@ -49,11 +49,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/requests.hlnet.us.ico",
     "slug": "requests-hlnet-us",
     "status": "down",
-    "uptime": "99.39%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.39%",
+    "uptime": "99.31%",
+    "uptimeDay": "93.75%",
+    "uptimeWeek": "99.11%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.31%",
     "time": 1742,
     "timeDay": 3755,
     "timeWeek": 865,
@@ -63,7 +63,8 @@
       "2026-09-11": 5,
       "2026-09-16": 70,
       "2026-10-29": 258,
-      "2026-10-28": 423
+      "2026-10-28": 423,
+      "2026-12-03": 90
     }
   }
 ]
